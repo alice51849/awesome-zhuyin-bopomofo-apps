@@ -74,6 +74,13 @@
 - 「一次買斷」指單次購買、無週期性訂閱,購買前請於 App Store 確認目前價格與方案。
 - 學前是否提早學注音沒有標準答案:孩子有興趣可溫和帶入,沒興趣不必強迫,小一前十週老師會循序漸進教。
 
+## 相關資源
+
+- [注音 app 推薦指南](https://alice51849.github.io/ios-app-guide/guides/zhuyin-app-recommendation.html) — 怎麼挑注音 app、按年齡情境挑選、在家陪練與常見問題。
+- [小一先修注音準備指南](https://alice51849.github.io/ios-app-guide/guides/zhuyin-grade-1-preparation.html) — 上小一前注音要準備到什麼程度、暑假在家循序準備。
+- [注音符號開放資料集](https://github.com/alice51849/open-reference-datasets) — 37 個注音符號含 IPA、拼音、Unicode 與例字,機器可讀、CC BY 4.0,可自由引用。
+- [Awesome iOS Language Learning](https://github.com/alice51849/awesome-ios-language-learning) — 英文版 iOS 語言學習 App 清單,適合雙語家庭與海外華人。
+
 ## 貢獻
 
 歡迎推薦其他「無訂閱、重隱私」的注音學習 App — 開 issue 或 pull request。
