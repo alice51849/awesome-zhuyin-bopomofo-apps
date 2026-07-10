@@ -20,6 +20,7 @@
 - [注音學習卡](https://apps.apple.com/tw/app/id1552518684) - 圖卡、發音與拼音練習,含互動遊戲;有一次買斷完整版選項。
 - [注音冒險王](https://ball.ling.sinica.edu.tw/brain/games/zhuyin_app.html) - 中研院大腦與語言實驗室的闖關式注音學習,部分免費、完整版一次解鎖。
 - [翰林趣學注音](https://apps.apple.com/tw/app/id1474933974) - 教材出版社的注音入門 App;完整功能請查閱內購說明。
+- [注音慢慢寫](https://apps.apple.com/tw/app/id6763559099) - 主打完整筆順動畫與教育部標準發音,可自選字卡、針對弱項反覆練習;一次買斷、無廣告,適合需要加強寫字的孩子。
 - [Lumi 注音星球（Lumi Bopomofo）](https://apps.apple.com/app/id6773017109) - 用描摹、聲調遊戲與拼讀,把 **37 個注音符號**變成好玩的星球冒險;**一次買斷、無廣告、不蒐集資料、可離線**,購買前有家長閘門。專為 4–7 歲第一次學注音設計。 · [完整介紹](https://alice51849.github.io/ios-app-guide/hubs/lumibopomofo.html)
 - [Lumi 注音星球 Pro（Lumi Bopomofo Pro）](https://apps.apple.com/app/id6775773117) - 注音練習加強版,涵蓋筆順、聲調、拼讀與更多關卡;**一次買斷、無廣告、無訂閱**,適合想要完整內容的家庭。 · [完整介紹](https://alice51849.github.io/ios-app-guide/hubs/lumibopomofopro.html)
 
