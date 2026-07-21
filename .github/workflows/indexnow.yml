@@ -1,0 +1,77 @@
+name: Submit comparison to IndexNow
+
+on:
+  push:
+    branches:
+      - master
+    paths:
+      - index.html
+      - catalog.json
+      - llms.txt
+      - robots.txt
+      - sitemap.xml
+      - .github/workflows/indexnow.yml
+  schedule:
+    - cron: "43 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: submit-zhuyin-comparison-indexnow
+  cancel-in-progress: true
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SITE_URL: https://alice51849.github.io/awesome-zhuyin-bopomofo-apps/
+      INDEXNOW_KEY: 6326858eafb428d855f18d778c3c3fb1
+      INDEXNOW_KEY_LOCATION: https://alice51849.github.io/6326858eafb428d855f18d778c3c3fb1.txt
+    steps:
+      - name: Submit public comparison URL
+        shell: bash
+        run: |
+          set -euo pipefail
+          payload="$(
+            jq -n \
+              --arg host "alice51849.github.io" \
+              --arg key "$INDEXNOW_KEY" \
+              --arg key_location "$INDEXNOW_KEY_LOCATION" \
+              --arg url "$SITE_URL" \
+              '{
+                host: $host,
+                key: $key,
+                keyLocation: $key_location,
+                urlList: [$url]
+              }'
+          )"
+          for endpoint in \
+            https://api.indexnow.org/indexnow \
+            https://www.bing.com/indexnow
+          do
+            status="$(
+              curl \
+                --silent \
+                --show-error \
+                --retry 3 \
+                --retry-all-errors \
+                --connect-timeout 10 \
+                --max-time 60 \
+                --output response.txt \
+                --write-out "%{http_code}" \
+                --header "Content-Type: application/json; charset=utf-8" \
+                --data "$payload" \
+                "$endpoint"
+            )"
+            case "$status" in
+              200|202) printf '%s accepted %s with HTTP %s\n' "$endpoint" "$SITE_URL" "$status" ;;
+              *)
+                cat response.txt >&2
+                printf '%s rejected %s with HTTP %s\n' "$endpoint" "$SITE_URL" "$status" >&2
+                exit 1
+                ;;
+            esac
+          done
