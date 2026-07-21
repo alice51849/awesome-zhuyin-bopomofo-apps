@@ -1,0 +1,113 @@
+{
+  "name": "2026 台灣注音學習 App 比較",
+  "language": "zh-Hant-TW",
+  "last_verified": "2026-07-21",
+  "maintainer_disclosure": "由 Lumi 注音星球系列開發者維護;第一方整理,不是獨立評測或排名。",
+  "methodology": "依名稱排列。價格與功能來自台灣 App Store 或開發單位公開資料;下載價格不必然代表所有內容免費。",
+  "apps": [
+    {
+      "app_store_id": "6773017109",
+      "name": "Lumi 注音星球",
+      "developer": "Guan Feng Lai",
+      "developer_affiliated_with_maintainer": true,
+      "download_price_twd": 0,
+      "payment_note": "免費下載;完整內容以單次內購解鎖",
+      "ads": false,
+      "account_required": false,
+      "offline": true,
+      "best_fit": "4–7 歲初學;遊戲、描摹、聲調與拼讀",
+      "app_store_url": "https://apps.apple.com/tw/app/id6773017109"
+    },
+    {
+      "app_store_id": "6775773117",
+      "name": "Lumi 注音星球 Pro",
+      "developer": "Guan Feng Lai",
+      "developer_affiliated_with_maintainer": true,
+      "download_price_twd": 290,
+      "payment_note": "付費下載;一次購買,沒有訂閱或其他內購",
+      "ads": false,
+      "account_required": false,
+      "offline": true,
+      "best_fit": "3–7 歲;需要完整 37 音、聲調、拼讀與筆順",
+      "app_store_url": "https://apps.apple.com/tw/app/id6775773117"
+    },
+    {
+      "app_store_id": "1452288570",
+      "name": "注音冒險王",
+      "developer": "中央研究院大腦與語言實驗室",
+      "developer_affiliated_with_maintainer": false,
+      "download_price_twd": 0,
+      "payment_note": "免費",
+      "ads": null,
+      "account_required": true,
+      "offline": false,
+      "best_fit": "需要教師功能、學習歷程與闖關練習",
+      "app_store_url": "https://apps.apple.com/tw/app/id1452288570"
+    },
+    {
+      "app_store_id": "1552518684",
+      "name": "注音學習卡",
+      "developer": "Ta Chang Song",
+      "developer_affiliated_with_maintainer": false,
+      "download_price_twd": 0,
+      "payment_note": "免費版",
+      "ads": null,
+      "account_required": null,
+      "offline": null,
+      "best_fit": "有聲圖卡、拼圖與測驗",
+      "app_store_url": "https://apps.apple.com/tw/app/id1552518684"
+    },
+    {
+      "app_store_id": "1528339444",
+      "name": "注音學習卡 PRO",
+      "developer": "Ta Chang Song",
+      "developer_affiliated_with_maintainer": false,
+      "download_price_twd": 60,
+      "payment_note": "付費下載",
+      "ads": false,
+      "account_required": null,
+      "offline": true,
+      "best_fit": "完整有聲圖卡、拼圖與測驗",
+      "app_store_url": "https://apps.apple.com/tw/app/id1528339444"
+    },
+    {
+      "app_store_id": "1466162664",
+      "name": "注音拼音學習好好玩",
+      "developer": "Yu-Ching Hsu",
+      "developer_affiliated_with_maintainer": false,
+      "download_price_twd": 0,
+      "payment_note": "免費下載;完整付款方式以 App Store 為準",
+      "ads": null,
+      "account_required": null,
+      "offline": null,
+      "best_fit": "四聲、手寫、鍵盤與漢語拼音",
+      "app_store_url": "https://apps.apple.com/tw/app/id1466162664"
+    },
+    {
+      "app_store_id": "783256236",
+      "name": "注音筆順練習",
+      "developer": "iDigiFun Inc.",
+      "developer_affiliated_with_maintainer": false,
+      "download_price_twd": 0,
+      "payment_note": "免費版含廣告;可單次付費移除廣告",
+      "ads": true,
+      "account_required": null,
+      "offline": null,
+      "best_fit": "動畫筆順與描寫",
+      "app_store_url": "https://apps.apple.com/tw/app/id783256236"
+    },
+    {
+      "app_store_id": "6763559099",
+      "name": "零鴨蛋",
+      "developer": "wei ming chen",
+      "developer_affiliated_with_maintainer": false,
+      "download_price_twd": 0,
+      "payment_note": "免費;官方說明標示無內購",
+      "ads": false,
+      "account_required": false,
+      "offline": true,
+      "best_fit": "3–10 歲;注音、國字、數學與英文綜合練習",
+      "app_store_url": "https://apps.apple.com/tw/app/id6763559099"
+    }
+  ]
+}
