@@ -4,7 +4,7 @@
 
 > **透明揭露:**本清單由 Lumi 注音星球系列的開發者維護,同時收錄其他開發者與研究機構的 App;這是第一方整理,不是獨立評測或排名。App 名稱與商標屬各自擁有者所有,僅供辨識。價格與功能可能異動,購買前請以 App Store 為準。
 
-[開啟 2026 台灣家長比較頁](https://alice51849.github.io/awesome-zhuyin-bopomofo-apps/) · 最後查核:2026-07-21
+[開啟 2026 台灣家長比較頁](https://open.cait518.cc/awesome-zhuyin-bopomofo-apps/) · 最後查核:2026-07-21
 
 ## 目錄
 
@@ -21,8 +21,8 @@
 
 以下依名稱排列,不是名次。下載價格與功能依 2026-07-21 台灣 App Store 或開發單位公開資料查核:
 
-- [Lumi 注音星球（Lumi Bopomofo）](https://apps.apple.com/tw/app/id6773017109) - 免費下載,用描摹、聲調遊戲與拼讀認識 **37 個注音符號**;無廣告、免註冊、不蒐集個資,完整內容以單次內購解鎖。專為 4–7 歲第一次學注音設計。 · [完整介紹](https://alice51849.github.io/ios-app-guide/hubs/lumibopomofo.html)
-- [Lumi 注音星球 Pro（Lumi Bopomofo Pro）](https://apps.apple.com/tw/app/id6775773117) - 台灣商店售價 NT$290 的完整付費版,涵蓋筆順、聲調、拼讀與完整關卡;一次購買、無廣告、無訂閱、免登入、可離線。 · [完整介紹](https://alice51849.github.io/ios-app-guide/hubs/lumibopomofopro.html)
+- [Lumi 注音星球（Lumi Bopomofo）](https://apps.apple.com/tw/app/id6773017109) - 免費下載,用描摹、聲調遊戲與拼讀認識 **37 個注音符號**;無廣告、免註冊、不蒐集個資,完整內容以單次內購解鎖。專為 4–7 歲第一次學注音設計。 · [完整介紹](https://open.cait518.cc/ios-app-guide/hubs/lumibopomofo.html)
+- [Lumi 注音星球 Pro（Lumi Bopomofo Pro）](https://apps.apple.com/tw/app/id6775773117) - 台灣商店售價 NT$290 的完整付費版,涵蓋筆順、聲調、拼讀與完整關卡;一次購買、無廣告、無訂閱、免登入、可離線。 · [完整介紹](https://open.cait518.cc/ios-app-guide/hubs/lumibopomofopro.html)
 - [注音冒險王](https://apps.apple.com/tw/app/id1452288570) - 中研院大腦與語言實驗室的免費闖關式注音學習,有教師與學習進度功能;新版需註冊帳號並連網。
 - [注音學習卡](https://apps.apple.com/tw/app/id1552518684) - 免費版,以有聲圖卡、拼圖與測驗練習注音。
 - [注音學習卡 PRO](https://apps.apple.com/tw/app/id1528339444) - 台灣商店售價 NT$60 的付費版;官方說明標示無廣告、可離線與完整功能。
@@ -82,8 +82,8 @@
 
 ## 相關資源
 
-- [注音 app 推薦指南](https://alice51849.github.io/ios-app-guide/guides/zhuyin-app-recommendation.html) — 怎麼挑注音 app、按年齡情境挑選、在家陪練與常見問題。
-- [小一先修注音準備指南](https://alice51849.github.io/ios-app-guide/guides/zhuyin-grade-1-preparation.html) — 上小一前注音要準備到什麼程度、暑假在家循序準備。
+- [注音 app 推薦指南](https://open.cait518.cc/ios-app-guide/guides/zhuyin-app-recommendation.html) — 怎麼挑注音 app、按年齡情境挑選、在家陪練與常見問題。
+- [小一先修注音準備指南](https://open.cait518.cc/ios-app-guide/guides/zhuyin-grade-1-preparation.html) — 上小一前注音要準備到什麼程度、暑假在家循序準備。
 - [注音符號開放資料集](https://github.com/alice51849/open-reference-datasets) — 37 個注音符號含 IPA、拼音、Unicode 與例字,機器可讀、CC BY 4.0,可自由引用。
 - [Awesome iOS Language Learning](https://github.com/alice51849/awesome-ios-language-learning) — 英文版 iOS 語言學習 App 清單,適合雙語家庭與海外華人。
 
