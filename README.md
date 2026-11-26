@@ -19,13 +19,13 @@
 
 ## 注音符號入門與遊戲
 
-以下依名稱排列,不是名次。下載價格與功能依 2026-07-21 台灣 App Store 或開發單位公開資料查核:
+以下依名稱排列,不是名次。下載方式與功能依 2026-07-21 台灣 App Store 或開發單位公開資料查核:
 
-- [Lumi 注音星球（Lumi Bopomofo）](https://apps.apple.com/tw/app/id6773017109) - 免費下載,用描摹、聲調遊戲與拼讀認識 **37 個注音符號**;無廣告、免註冊、不蒐集個資,完整內容以單次內購解鎖。專為 4–7 歲第一次學注音設計。 · [完整介紹](https://open.cait518.cc/ios-app-guide/hubs/lumibopomofo.html)
-- [Lumi 注音星球 Pro（Lumi Bopomofo Pro）](https://apps.apple.com/tw/app/id6775773117) - 台灣商店售價 NT$290 的完整付費版,涵蓋筆順、聲調、拼讀與完整關卡;一次購買、無廣告、無訂閱、免登入、可離線。 · [完整介紹](https://open.cait518.cc/ios-app-guide/hubs/lumibopomofopro.html)
+- [Lumi 注音星球（Lumi Bopomofo）](https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=sqc1127c_lumibopomofo_zh1) - 免費下載,用描摹、聲調遊戲與拼讀認識 **37 個注音符號**;無廣告、免註冊、不蒐集個資,完整內容以單次內購解鎖。專為 4–7 歲第一次學注音設計。另有 [Android 版](https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&hl=zh_TW&referrer=utm_source%3Dsqc1127c_lumibopomofo_zh1%26utm_medium%3Dguide%26utm_campaign%3Dcmp1)。 · [完整介紹](https://open.cait518.cc/ios-app-guide/hubs/lumibopomofo.html)
+- [Lumi 注音星球 Pro（Lumi Bopomofo Pro）](https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=sqc1127c_lumibopomofopro_zh1) - 付費下載的完整版(價格以 App Store 頁為準),涵蓋筆順、聲調、拼讀與完整關卡;一次購買、無廣告、無訂閱、免登入、可離線。另有 [Android 版](https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&hl=zh_TW&referrer=utm_source%3Dsqc1127c_lumibopomofopro_zh1%26utm_medium%3Dguide%26utm_campaign%3Dcmp1)。 · [完整介紹](https://open.cait518.cc/ios-app-guide/hubs/lumibopomofopro.html)
 - [注音冒險王](https://apps.apple.com/tw/app/id1452288570) - 中研院大腦與語言實驗室的免費闖關式注音學習,有教師與學習進度功能;新版需註冊帳號並連網。
 - [注音學習卡](https://apps.apple.com/tw/app/id1552518684) - 免費版,以有聲圖卡、拼圖與測驗練習注音。
-- [注音學習卡 PRO](https://apps.apple.com/tw/app/id1528339444) - 台灣商店售價 NT$60 的付費版;官方說明標示無廣告、可離線與完整功能。
+- [注音學習卡 PRO](https://apps.apple.com/tw/app/id1528339444) - 付費下載版(價格以 App Store 頁為準);官方說明標示無廣告、可離線與完整功能。
 - [注音拼音學習好好玩](https://apps.apple.com/tw/app/id1466162664) - 免費下載,涵蓋四聲、注音手寫、鍵盤與漢語拼音練習;完整付款方式請以 App Store 為準。
 - [注音筆順練習](https://apps.apple.com/tw/app/id783256236) - 免費下載,主打動畫筆順與描寫;官方說明標示免費版含廣告,可單次付費移除。
 - [零鴨蛋](https://apps.apple.com/tw/app/id6763559099) - 免費下載,除了 37 音與四聲,也含國字、數學與英文練習;官方說明標示可離線、無廣告、無追蹤、無內購。
@@ -40,7 +40,7 @@
 - **海外華人子女**:搭配注音學發音,**避免用英語的音去套注音**;建議影片 + App 混搭,家長陪讀效果最好。
 - **跟不上或會抗拒的孩子**:把目標拆小(一天一兩個音)、多用**遊戲與鼓勵**、絕不施壓;買斷型 App 沒有扣款壓力,可以慢慢來。
 
-> 想先試用一次解鎖的 4–7 歲入門玩法,可看[Lumi 注音星球](https://apps.apple.com/tw/app/id6773017109);想要一次付費、無廣告、可離線且涵蓋 37 音+聲調+拼讀的 3–7 歲完整內容,可看[Pro 版](https://apps.apple.com/tw/app/id6775773117)。兩款皆由本頁維護者開發。
+> 想先免費下載、打開就用免費版的 4–7 歲入門玩法,可看[Lumi 注音星球](https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=sqc1127c_lumibopomofo_zh1);想要一次付費、無廣告、可離線且涵蓋 37 音+聲調+拼讀、適合學齡前到小一銜接的完整內容,可看[Pro 版](https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=sqc1127c_lumibopomofopro_zh1)。兩款皆由本頁維護者開發。
 
 ## 挑選重點
 

@@ -3,7 +3,7 @@
   "language": "zh-Hant-TW",
   "last_verified": "2026-07-21",
   "maintainer_disclosure": "由 Lumi 注音星球系列開發者維護;第一方整理,不是獨立評測或排名。",
-  "methodology": "依名稱排列。價格與功能來自台灣 App Store 或開發單位公開資料;下載價格不必然代表所有內容免費。",
+  "methodology": "依名稱排列。功能與下載方式來自台灣 App Store 或開發單位公開資料;付費下載的價格不列數字,以 App Store 頁為準;下載價格不必然代表所有內容免費。",
   "apps": [
     {
       "app_store_id": "6773017109",
@@ -16,20 +16,22 @@
       "account_required": false,
       "offline": true,
       "best_fit": "4–7 歲初學;遊戲、描摹、聲調與拼讀",
-      "app_store_url": "https://apps.apple.com/tw/app/id6773017109"
+      "app_store_url": "https://apps.apple.com/tw/app/id6773017109?pt=118326163&ct=sqc1127c_lumibopomofo_zh1",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyin&hl=zh_TW&referrer=utm_source%3Dsqc1127c_lumibopomofo_zh1%26utm_medium%3Dguide%26utm_campaign%3Dcmp1"
     },
     {
       "app_store_id": "6775773117",
       "name": "Lumi 注音星球 Pro",
       "developer": "Guan Feng Lai",
       "developer_affiliated_with_maintainer": true,
-      "download_price_twd": 290,
+      "download_price_twd": null,
       "payment_note": "付費下載;一次購買,沒有訂閱或其他內購",
       "ads": false,
       "account_required": false,
       "offline": true,
-      "best_fit": "3–7 歲;需要完整 37 音、聲調、拼讀與筆順",
-      "app_store_url": "https://apps.apple.com/tw/app/id6775773117"
+      "best_fit": "學齡前到小一銜接;需要完整 37 音、聲調、拼讀與筆順",
+      "app_store_url": "https://apps.apple.com/tw/app/id6775773117?pt=118326163&ct=sqc1127c_lumibopomofopro_zh1",
+      "google_play_url": "https://play.google.com/store/apps/details?id=com.alice51849.LumiZhuyinPro&hl=zh_TW&referrer=utm_source%3Dsqc1127c_lumibopomofopro_zh1%26utm_medium%3Dguide%26utm_campaign%3Dcmp1"
     },
     {
       "app_store_id": "1452288570",
@@ -62,7 +64,7 @@
       "name": "注音學習卡 PRO",
       "developer": "Ta Chang Song",
       "developer_affiliated_with_maintainer": false,
-      "download_price_twd": 60,
+      "download_price_twd": null,
       "payment_note": "付費下載",
       "ads": false,
       "account_required": null,
